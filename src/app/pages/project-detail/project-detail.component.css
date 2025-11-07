@@ -1,0 +1,6 @@
+/* Fallback styles for project detail */
+.max-w-4xl { max-width: 64rem; margin-left: auto; margin-right: auto; }
+.prose p { line-height: 1.6; }
+.flex { display: flex; }
+.flex-wrap { flex-wrap: wrap; }
+.gap-2 > * + * { margin-left: 0.5rem; }

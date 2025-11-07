@@ -1,0 +1,17 @@
+<div class="space-y-8">
+  <h1 class="text-4xl font-bold text-center">{{ 'projects.title' | translate }}</h1>
+
+  <div class="flex justify-center gap-4 mb-8">
+    <input #searchInput type="text" placeholder="{{ 'projects.searchPlaceholder' | translate }}" (input)="searchTerm.set(searchInput.value)" class="px-4 py-2 border rounded-md w-full md:w-1/3 bg-gray-100 dark:bg-gray-800 border-gray-300 dark:border-gray-600">
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    @for (project of filteredProjects(); track project.slug) {
+      <app-project-card [project]="project"></app-project-card>
+    }
+  </div>
+
+  @if (filteredProjects().length === 0) {
+    <p class="text-center text-gray-500">{{ 'projects.noResults' | translate }}</p>
+  }
+</div>

@@ -1,0 +1,6 @@
+/* Resume page fallback styles */
+.max-w-3xl { max-width: 48rem; margin-left: auto; margin-right: auto; }
+.text-center { text-align: center; }
+.flex { display: flex; }
+.justify-center { justify-content: center; }
+.gap-4 > * + * { margin-left: 1rem; }

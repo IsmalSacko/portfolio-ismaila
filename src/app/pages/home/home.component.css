@@ -1,0 +1,43 @@
+.profile-avatar {
+  box-shadow: 0 6px 18px rgba(2,6,23,0.45);
+  object-fit: cover !important;
+}
+
+/* container left unmodified here (global container rules live in src/styles.css) */
+
+/* --- Hero content panel: semi-opaque card to improve readability over background --- */
+.hero-content {
+  --tw-bg-opacity: 0.35;
+  background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1));
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+@media (prefers-color-scheme: light) {
+  .hero-content {
+    background-color: rgba(255,255,255,0.88);
+    color: #0f172a;
+    border: 1px solid rgba(2,6,23,0.04);
+  }
+}
+
+/* Buttons */
+.hero-content .btn { display: inline-block; padding: 0.625rem 1rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; }
+.hero-content .btn-primary { background-color: #4f46e5; color: #fff; }
+.hero-content .btn-primary:hover { background-color: #4338ca; }
+.hero-content .btn-ghost { color: inherit; background: transparent; }
+
+/* CTA layout: stack on small screens, row on md+ */
+.hero-content .ctas { display: flex; gap: 0.75rem; justify-content: center; align-items: center; }
+@media (max-width: 640px) {
+  .hero-content .ctas { flex-direction: column; }
+  .hero-content .btn { width: 100%; text-align: center; }
+  
+}
+
+/* Responsive tweaks for hero text */
+.hero-content h1 { font-size: clamp(1.6rem, 3.5vw, 3.5rem); margin-bottom: 0.25rem; }
+.hero-content p { margin: 0.25rem 0; }

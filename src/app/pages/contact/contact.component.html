@@ -1,0 +1,44 @@
+<div class="max-w-2xl mx-auto">
+  <h1 class="text-4xl font-bold text-center mb-8">{{ 'contact.title' | translate }}</h1>
+  
+  <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="space-y-6">
+    <div>
+      <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300">{{ 'contact.nameLabel' | translate }}</label>
+  <input id="name" type="text" formControlName="name" class="mt-1 block w-full px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-300 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+      @if (contactForm.get('name')?.invalid && contactForm.get('name')?.touched) {
+        <p class="text-red-500 text-sm mt-1">{{ 'contact.nameRequired' | translate }}</p>
+      }
+    </div>
+
+    <div>
+      <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300">{{ 'contact.emailLabel' | translate }}</label>
+  <input id="email" type="email" formControlName="email" class="mt-1 block w-full px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-300 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+      @if (contactForm.get('email')?.invalid && contactForm.get('email')?.touched) {
+        <p class="text-red-500 text-sm mt-1">{{ 'contact.emailRequired' | translate }}</p>
+      }
+    </div>
+
+    <div>
+      <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300">{{ 'contact.messageLabel' | translate }}</label>
+  <textarea id="message" formControlName="message" rows="4" class="mt-1 block w-full px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-300 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+      @if (contactForm.get('message')?.invalid && contactForm.get('message')?.touched) {
+        <p class="text-red-500 text-sm mt-1">{{ 'contact.messageRequired' | translate }}</p>
+      }
+    </div>
+
+    <div>
+      <button type="submit" [disabled]="contactForm.invalid" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:opacity-50">{{ 'contact.submit' | translate }}</button>
+    </div>
+  </form>
+
+  @if (submissionStatus() === 'success') {
+    <div class="mt-4 p-4 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 rounded-md">
+      <p>{{ 'contact.success' | translate }}</p>
+    </div>
+  }
+  @if (submissionStatus() === 'error') {
+    <div class="mt-4 p-4 bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 rounded-md">
+      <p>{{ 'contact.error' | translate }}</p>
+    </div>
+  }
+</div>

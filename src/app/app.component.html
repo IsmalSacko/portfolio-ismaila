@@ -1,0 +1,8 @@
+<div class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 min-h-screen flex flex-col">
+  <app-loading-bar></app-loading-bar>
+  <app-header></app-header>
+  <main class="flex-grow container mx-auto px-6 py-8 transition-opacity duration-200" [class.opacity-60]="loading()" [class.pointer-events-none]="loading()">
+    <router-outlet></router-outlet>
+  </main>
+  <app-footer></app-footer>
+</div>

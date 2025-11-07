@@ -1,0 +1,32 @@
+    <div class="space-y-12">
+      <h1 class="text-4xl font-bold text-center">{{ 'about.title' | translate }}</h1>
+      
+      @if (profile(); as p) {
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+          <div class="md:col-span-1">
+            <img [src]="p.avatar" alt="Avatar de {{ p.name }}" class="w-48 h-48 rounded-full mx-auto mb-4 ring-4 ring-indigo-500 profile-avatar">
+          </div>
+          <div class="md:col-span-2">
+            <p class="text-lg">{{ 'profile.summary' | translate }}</p>
+          </div>
+        </section>
+      }
+
+      <section id="timeline">
+        <h2 class="text-3xl font-bold text-center mb-8">{{ 'about.timelineTitle' | translate }}</h2>
+        <div class="relative border-l-2 border-indigo-500 ml-6">
+          @for (item of experienceIndexed(); track item.company) {
+            <div class="mb-8 pl-8">
+              <div class="absolute -left-3 mt-1.5 w-6 h-6 bg-indigo-500 rounded-full"></div>
+              <p class="text-md text-indigo-700 font-bold">{{ item.start }} - {{ item.end }}</p>
+              <h3 class="text-xl font-semibold">{{ 'experience.roleAt' | translate:{ role: item.role, company: item.company } }}</h3>
+              <ul class="list-disc list-inside mt-2">
+                @for (highlight of item.highlights; track highlight) {
+                  <li>{{ ('experience.' + item._index + '.highlight.' + (item.highlights.indexOf(highlight))) | translate }}</li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+      </section>
+    </div>

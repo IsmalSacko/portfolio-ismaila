@@ -1,0 +1,23 @@
+<header class="app-header bg-gray-100 dark:bg-gray-800 shadow-md fixed top-0 left-0 right-0 z-50 transition-colors duration-300">
+  <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <a routerLink="/" class="text-2xl font-bold text-gray-800 dark:text-white">{{ profileName() }}</a>
+    <div class="hidden md:flex items-center space-x-6">
+  <a routerLink="/" routerLinkActive="text-indigo-500" [routerLinkActiveOptions]="{exact: true}" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500 dark:hover:text-indigo-400">{{ 'nav.home' | translate }}</a>
+  <a routerLink="/about" routerLinkActive="text-indigo-500" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500 dark:hover:text-indigo-400">{{ 'nav.about' | translate }}</a>
+  <a routerLink="/projects" routerLinkActive="text-indigo-500" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500 dark:hover:text-indigo-400">{{ 'nav.projects' | translate }}</a>
+  <a routerLink="/contact" routerLinkActive="text-indigo-500" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500 dark:hover:text-indigo-400">{{ 'nav.contact' | translate }}</a>
+  <a routerLink="/resume" routerLinkActive="text-indigo-500" class="text-gray-600 dark:text-gray-300 hover:text-indigo-500 dark:hover:text-indigo-400">{{ 'nav.resume' | translate }}</a>
+    </div>
+    <div class="flex items-center gap-2">
+      <button (click)="langService.toggleLanguage()" aria-label="Toggle language" class="p-2 rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">
+        <span *ngIf="langService.language() === 'fr'">🇫🇷 FR</span>
+        <span *ngIf="langService.language() === 'en'">🇬🇧 EN</span>
+      </button>
+      <button (click)="themeService.toggleTheme()" class="p-2 rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">
+        <span *ngIf="themeService.theme() === 'dark'">☀️</span>
+        <span *ngIf="themeService.theme() !== 'dark'">🌙</span>
+      </button>
+    </div>
+    <!-- Mobile menu button will go here -->
+  </nav>
+</header>

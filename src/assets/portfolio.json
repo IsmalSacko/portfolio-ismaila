@@ -1,0 +1,212 @@
+{
+  "profile": {
+    "name": "Ismaila SACKO",
+    "title": "Développeur Full Stack — Angular / Django",
+    "location": "18 Avenue Maurice Thorez, 69200, France",
+    "email": "ismalsacko@yahoo.fr",
+    "phone": "+33 6 05 75 84 94",
+    "website": "https://portfolio.ismael-dev.com",
+    "avatar": "assets/profile.png",
+    "summary": "Je suis un développeur Full Stack passionné par la conception d’applications web modernes, performantes et élégantes. Spécialisé dans Angular (Signals, SSR, RxJS) et Django / DRF, j’aime transformer des besoins métiers complexes en solutions intuitives, fiables et scalables. Mon approche combine rigueur technique, sens du produit et souci de l’expérience utilisateur. Je maîtrise l’ensemble du cycle de vie d’un projet — de la conception à la mise en production — avec une attention constante portée à la qualité du code, la maintenabilité et la performance."
+  },
+  "links": [
+    { "label": "Portfolio", "url": "https://portfolio.ismael-dev.com" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ismaila-sacko-6a5841151/" },
+    { "label": "GitHub", "url": "https://github.com/IsmalSacko" },
+    { "label": "Facebook", "url": "https://www.facebook.com/ismalsacko/" },
+    { "label": "Website", "url": "https://www.ismael-dev.com" },
+    { "label": "Projects", "url": "/projects" },
+    { "label": "Contact", "url": "/contact" },
+    { "label": "Whatsapp", "url": "https://wa.me/+22374988201" }
+
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        { "name": "Angular (Signals, SSR, Standalone Components)", "level": 5 },
+        { "name": "TypeScript / JavaScript (ES2023+)", "level": 5 },
+        { "name": "HTML5 / CSS3 / SCSS", "level": 5 },
+        { "name": "RxJS, NgRx, Services & Interceptors", "level": 5 },
+        { "name": "Material, TailwindCSS, PrimeNG", "level": 4 },
+        { "name": "Responsive Design & Accessibilité (WCAG)", "level": 4 }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        { "name": "Django / Django REST Framework", "level": 5 },
+        { "name": "Python 3 (Async, Typing, Scripts)", "level": 5 },
+        { "name": "FastAPI & Flask", "level": 4 },
+        { "name": "Symfony / Laravel (expérience projet)", "level": 3 }
+      ]
+    },
+    {
+      "category": "DevOps",
+      "items": [
+        { "name": "Docker & Docker Compose", "level": 5 },
+        { "name": "CI/CD (GitHub Actions, GitLab CI, Jenkins)", "level": 4 },
+        { "name": "Linux / Nginx / Gunicorn", "level": 4 },
+        { "name": "Cloud Deployment (VPS, Render, Railway, AWS EC2)", "level": 4 }
+      ]
+    },
+    {
+      "category": "Databases & APIs",
+      "items": [
+        { "name": "PostgreSQL (Schemas, Indexation, ORM Django)", "level": 5 },
+        { "name": "MySQL / SQLite", "level": 4 },
+        { "name": "RESTful API, JWT Auth, Pagination, Caching", "level": 5 },
+        { "name": "GraphQL (Apollo, Ariadne)", "level": 3 }
+      ]
+    },
+    {
+      "category": "Tools & Méthodes",
+      "items": [
+        { "name": "Git / GitHub / GitLab (branche, merge, PR, CI)", "level": 5 },
+        { "name": "Figma / UI Mockups / Design Systems", "level": 3 },
+        { "name": "Agile / Scrum / Jira / Trello", "level": 4 },
+        { "name": "VS Code, PyCharm, Postman, DBeaver", "level": 5 }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Traçabilité — Terres Fertiles",
+      "slug": "tracabilite-terres-fertiles",
+      "description": "Application complète de traçabilité agricole permettant de suivre le cycle de vie des lots depuis la production jusqu’à la distribution. Développement frontend avec Angular (Signals, SSR, state management RxJS) et backend Django REST Framework avec authentification JWT. Déploiement sur serveur Dockerisé avec pipeline CI/CD automatisé. L’outil permet aujourd’hui de centraliser la gestion de centaines de flux produits et d’assurer la conformité réglementaire.",
+      "year": 2025,
+      "url": "https://www.terres-fertiles.com/",
+      "repo": "",
+      "coverImage": "assets/projects/tf.jpg",
+      "tech": ["Angular", "Django", "Docker", "MySQL", "CI/CD"],
+      "tags": ["full-stack", "agriculture", "traceability", "production"]
+    },
+       {
+      "name": "Portfolio Personnel",
+      "slug": "portfolio-personnel",
+      "description": "Mon site portfolio personnel développé avec Angular et hébergé sur Render. Il présente mes compétences, projets et expériences professionnelles. Le site est optimisé pour la performance, le SEO et l’accessibilité.",
+      "year": 2025,
+      "url": "https://portfolio.ismael-dev.com",
+      "repo": "https://github.com/ismal/portfolio",
+      "coverImage": "assets/projects/cv.jpg",
+      "tech": ["Angular", "TypeScript", "TailwindCSS", "CI/CD"],
+      "tags": ["portfolio", "personal-site", "web-development"]
+    },
+    {
+      "name": "Outil de Visualisation Acoustique — Lasa",
+      "slug": "visualisation-acoustique-lasa",
+      "description": "Développement d’un tableau de bord web pour l’analyse et la visualisation des mesures acoustiques collectées sur site. L’application intègre des graphiques temps réel, des exports PDF et des tableaux dynamiques. Stack : Angular, Django REST Framework, Chart.js et WebSocket pour la mise à jour temps réel.",
+      "year": 2024,
+      "url": "https://www.lasa.fr/",
+      "repo": "",
+      "coverImage": "assets/projects/lasa.jpg",
+      "tech": ["Angular", "Django", "Chart.js", "Plotly","Data Visualization", "OpenstreetMap", "Google Maps"],
+      "tags": ["data-visualization", "real-time", "dashboard"]
+    },
+   {
+  "name": "Application mobile — SOS SÉCURITÉ",
+  "slug": "sos-securite",
+  "description": "Développement d’une application mobile destinée à la population malienne, permettant d’accéder rapidement à tous les numéros d’urgence et aux services de secours géolocalisés. L’application offre la possibilité d’envoyer des alertes en temps réel et d’obtenir des informations médicales ou de sécurité. SOS SÉCURITÉ vise à faciliter la coordination entre citoyens et services de secours pour sauver des vies.",
+  "year": 2022,
+  "url": "https://hydrometmali.org/sos-securite/",
+  "repo": "",
+  "coverImage": "assets/projects/opsise.jpg",
+  "tech": ["Laravel", "Flutter", "Firebase", "API REST", "Géolocalisation", "Android", "iOS"],
+  "tags": ["Laravel", "mobile", "sécurité", "urgence", "géolocalisation", "santé"]
+}
+
+  ],
+  "experience": [
+    {
+      "company": "Terres Fertiles",
+      "role": "Lead Developer / Développeur Full-Stack",
+      "start": "2025-05",
+      "end": "present",
+      "highlights": [
+        "Pilotage technique du projet de traçabilité agricole et architecture logicielle complète (Angular + Django).",
+        "Mise en œuvre d’un front Angular modulaire avec gestion d’état via Signals et RxJS, SSR pour SEO et performance.",
+        "Développement d’API REST sécurisées (Django DRF + JWT), sérialisation avancée, gestion des permissions et reporting.",
+        "Déploiement continu via GitHub Actions, conteneurisation Docker, et supervision avec Uptime Kuma & Grafana.",
+        "Encadrement technique d’une petite équipe, définition de la roadmap produit et intégration agile (sprints 2 semaines)."
+      ],
+      "tags": ["Angular", "Django", "Docker", "CI/CD", "Leadership"]
+    },
+    {
+      "company": "Terres Fertiles",
+      "role": "Développeur web Full Stack (CDD)",
+      "start": "2024-04",
+      "end": "2024-08",
+      "highlights": [
+        "Refonte du module d’authentification (JWT, refresh token, guards Angular).",
+        "Développement de composants Angular dynamiques (tableaux, formulaires réactifs, charts).",
+        "Optimisation des performances frontend via lazy loading et détection des changements manuelle.",
+        "Intégration complète des endpoints Django REST Framework et validation côté client."
+      ],
+      "tags": ["Angular", "Django", "API Integration", "Performance"]
+    },
+    {
+      "company": "Lasa — Ingénieries Acoustiques et Vibratoires",
+      "role": "Développeur web Full Stack",
+      "start": "2023-01",
+      "end": "2023-12",
+      "highlights": [
+        "Création d’une interface web de visualisation acoustique (Angular, Chart.js, Plotly, Django REST).",
+        "Optimisation des requêtes PostgreSQL et mise en cache Redis pour données volumineuses.",
+        "Mise en place d’un système d’authentification centralisé et de permissions basées sur les rôles.",
+        "Automatisation du reporting PDF et génération de graphiques interactifs."
+      ],
+      "tags": ["Angular", "Django", "PostgreSQL", "Redis", "Plotly", "Data Visualization"]
+    },
+    {
+  "company": "GROUPE OPSISE — Bamako, Mali",
+      "role": "Développeur web Full Stack",
+      "start": "2022-01",
+      "end": "2023-01",
+      "highlights": [
+        "Conception et développement de l’application mobile « SOS Sécurité » pour le Ministère malien de la Sécurité (MSPC).",
+        "Accès rapide aux numéros d’urgence et aux services de secours géolocalisés ; envoi d’alertes en temps réel.",
+        "Intégration d’API back-end et sécurisation des données ; robustesse en conditions terrain.",
+        "Collaboration avec les équipes ministérielles et formation des utilisateurs avec documentation."
+      ],
+      "tags": ["Django", "Laravel", "MySQL", "Bootstrap", "jQuery", "ERP"]
+    }
+  ],
+  "education": [
+    {
+      "school": "Université Lumière Lyon 2",
+      "degree": "Master 2 Informatique — Développement Logiciel & Systèmes Intelligents",
+      "start": "2024",
+      "end": "2025",
+      "details": "Approfondissement en développement web avancé, architectures logicielles et systèmes distribués. Travaux pratiques sur Angular, Django et IA appliquée."
+    },
+    {
+      "school": "Université Lumière Lyon 2",
+      "degree": "Master 1 Informatique",
+      "start": "2023",
+      "end": "2024",
+      "details": "Bases solides en algorithmique, conception logicielle, bases de données et méthodes agiles."
+    },
+    {
+      "school": "Université de Marseille",
+      "degree": "Licence Professionnelle Informatique — Développement d’Applications",
+      "start": "2022",
+      "end": "2023",
+      "details": "Formation orientée développement web et mobile, avec projets réels en Python, PHP et JavaScript."
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Julien M., CTO Terres Fertiles",
+      "content": "Ismaila a su piloter avec rigueur et créativité notre projet stratégique. Son expertise Angular/Django, sa capacité à anticiper les besoins techniques et à maintenir un haut niveau de qualité de code ont été essentielles à notre succès."
+    },
+    {
+      "author": "Fatou D., Cheffe de projet Lasa",
+      "content": "Un excellent développeur, autonome et orienté solution. Sa maîtrise du front et du back lui permet de proposer des solutions complètes et élégantes. Toujours force de proposition et pédagogue."
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2025-10-31",
+    "version": "2.0",
+    "type": "portfolio"
+  }
+}

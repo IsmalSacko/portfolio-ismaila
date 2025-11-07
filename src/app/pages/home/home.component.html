@@ -1,0 +1,33 @@
+<div class="space-y-16 container">
+      @if (profile(); as p) {
+        <section id="hero" class="text-center">
+          <div class="hero-content mx-auto max-w-2xl">
+            <img [src]="p.avatar" alt="Avatar de {{ p.name }}" class="w-32 h-32 rounded-full mx-auto mb-4 ring-4 ring-indigo-500 profile-avatar">
+            <h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-6xl">{{ p.name }}</h1>
+            <p class="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">{{ p.title }}</p>
+            <p class="mt-2 text-md leading-8 text-gray-500 dark:text-gray-400">{{ p.location }}</p>
+
+            <div class="mt-8 ctas">
+              <a href="projects" class="btn btn-primary">{{ 'hero.seeProjects' | translate }}</a>
+              <a href="/assets/cv.pdf" download class="btn btn-ghost">{{ 'hero.downloadCV' | translate }} <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </section>
+      }
+
+      <section id="skills">
+        <h2 class="text-3xl font-bold text-center mb-8">{{ 'skills.title' | translate }}</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+          @for (category of skills(); track category.category) {
+            <div class="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg">
+              <h3 class="text-xl font-semibold mb-4">{{ categoryKey(category.category) | translate }}</h3>
+              <ul class="space-y-2">
+                @for (skill of category.items; track skill.name) {
+                  <li>{{ skillKey(skill.name) | translate }}</li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+      </section>
+    </div>

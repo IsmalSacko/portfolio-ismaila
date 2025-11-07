@@ -1,0 +1,9 @@
+/* App-level fallback styles (used when Tailwind isn't available in the editor) */
+:root { --bg: #ffffff; }
+
+.min-h-screen { min-height: 100vh; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.flex-grow { flex: 1 1 auto; }
+.container { max-width: 1024px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+

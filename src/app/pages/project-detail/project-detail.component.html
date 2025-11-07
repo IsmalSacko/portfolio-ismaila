@@ -1,0 +1,48 @@
+@if (project(); as p) {
+  <div class="max-w-4xl mx-auto">
+  <a routerLink="/projects" class="group inline-flex items-center gap-2 mb-4 px-3 py-2 rounded-md text-sm font-medium text-indigo-600 dark:text-indigo-400 bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-900/30 dark:hover:bg-indigo-900/50 border border-indigo-200 dark:border-indigo-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500">
+    <svg class="h-4 w-4 transition-transform group-hover:-translate-x-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <path fill-rule="evenodd" d="M7.707 14.707a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414l4-4a1 1 0 111.414 1.414L5.414 9H17a1 1 0 110 2H5.414l2.293 2.293a1 1 0 010 1.414z" clip-rule="evenodd" />
+    </svg>
+    <span>{{ 'project.backToProjects' | translate }}</span>
+  </a>
+  <h1 class="text-4xl font-bold mb-2">{{ ('project.' + p.slug + '.name') | translate }}</h1>
+    <p class="text-indigo-500 mb-6 text-2xl font-bold">{{ p.year }}</p>
+    
+    <img
+      [src]="p.coverImage || ('assets/projects/' + p.slug + '.webp')"
+      (error)="onImgError($event)"
+      [alt]="'Image de couverture pour ' + (('project.' + p.slug + '.name') | translate)"
+      class="w-full rounded-lg shadow-lg mb-8">
+
+    <div class="prose dark:prose-invert max-w-none">
+  <p>{{ ('project.' + p.slug + '.description') | translate }}</p>
+    </div>
+
+    <div class="mt-8">
+  <h3 class="text-2xl font-bold mb-4">{{ 'project.technologies' | translate }}</h3>
+      <div class="flex flex-wrap gap-2">
+        @for (tech of p.tech; track tech) {
+          <span class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-3 py-1 rounded-md">{{ tech }}</span>
+        }
+      </div>
+      <h3 class="text-2xl font-bold mb-4">{{ 'project.tags' | translate }}</h3>
+            <div class="flex flex-wrap gap-2">
+        @for (tag of p.tags; track tag) {
+          <span class="bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-3 py-1 rounded-md">{{ tag }}</span>
+        }
+      </div>
+    </div>
+
+    <div class="mt-8 flex gap-4">
+        @if (p.url) {
+        <a [href]="p.url" target="_blank" class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700">{{ 'project.demo' | translate }}</a>
+      }
+      @if (p.repo) {
+        <a [href]="p.repo" target="_blank" class="bg-gray-600 text-white px-4 py-2 rounded-md hover:bg-gray-700">{{ 'project.repo' | translate }}</a>
+      }
+    </div>
+  </div>
+} @else {
+  <p class="text-center">{{ 'project.notFound' | translate }}</p>
+}
