@@ -12,6 +12,12 @@ export const TRANSLATIONS: Record<string, Record<string, string>> = {
    
     // profile
     'profile.summary': "I'm a Full Stack developer specialized in Angular (Signals, SSR) and Django/DRF. I design modern, performant and maintainable web applications and care about code quality, UX and scalability.",
+  'profile.name': 'Ismaila SACKO',
+  'profile.title': 'Full Stack Developer — Angular / Django',
+  'profile.location': 'Avenue Maurice Thorez, 69200, France',
+  'profile.email': 'ismalsacko@yahoo.fr',
+  'profile.phone': '+33 6 05 75 84 94',
+  'profile.website': 'https://portfolio.ismael-dev.com',
 
     // experience role template
     'experience.roleAt': '{role} at {company}',
@@ -153,6 +159,12 @@ export const TRANSLATIONS: Record<string, Record<string, string>> = {
     'project.demo': 'Voir la démo',
     // profile
     'profile.summary': "Je suis un développeur Full Stack spécialisé en Angular (Signals, SSR) et Django/DRF. Je conçois des applications web modernes, performantes et maintenables, avec un souci constant de la qualité du code, de l'expérience utilisateur et de la scalabilité.",
+  'profile.name': 'Ismaila SACKO',
+  'profile.title': 'Développeur Full Stack — Angular / Django',
+  'profile.location': 'Avenue Maurice Thorez, 69200, France',
+  'profile.email': 'ismalsacko@yahoo.fr',
+  'profile.phone': '+33 6 05 75 84 94',
+  'profile.website': 'https://portfolio.ismael-dev.com',
 
     // experience role template
     'experience.roleAt': '{role} chez {company}',
